@@ -1,0 +1,14 @@
+# PHP
+test.php
+test.js
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
